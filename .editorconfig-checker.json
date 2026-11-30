@@ -1,9 +1,10 @@
 {
-  "exclude": [
+  "Exclude": [
     ".git",
     "node_modules",
     "coverage/",
     "lib/",
+    ".husky/_",
     "\\.DS_Store$"
   ]
 }
