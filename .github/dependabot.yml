@@ -1,12 +1,19 @@
-# https://help.github.com/github/administering-a-repository/configuration-options-for-dependency-updates
-
+# Library repo: apps that install it resolve their own dependencies, so updates here only
+# keep the library's own build and tests current. One grouped PR a month, auto-merged
+# when green by .github/workflows/dependabot-automerge.yml.
 version: 2
 updates:
-  - package-ecosystem: 'npm'
-    directory: '/'
+  - package-ecosystem: npm
+    directory: /
     schedule:
-      interval: 'daily'
-    allow:
-      - dependency-type: 'production'
-#    reviewers:
-#      - "jessety"
+      interval: monthly
+    groups:
+      npm:
+        patterns: ["*"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      github-actions:
+        patterns: ["*"]
