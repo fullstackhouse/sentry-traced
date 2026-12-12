@@ -1,3 +1,9 @@
+## 1.1.3 (2026-12-12)
+
+### Fix
+
+- **deps**: patch Dependabot security alerts (#33)
+
 ## 1.1.2 (2023-05-29)
 
 ### Fix
