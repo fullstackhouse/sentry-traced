@@ -7,13 +7,18 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    ignore:
+      # Sentry 8+ removed the Hub/transaction API this library wraps (getCurrentHub,
+      # startTransaction, configureScope). Moving to it is a port, not a bump.
+      - dependency-name: '@sentry/*'
+        update-types: ['version-update:semver-major']
     groups:
       npm:
-        patterns: ["*"]
+        patterns: ['*']
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: monthly
     groups:
       github-actions:
-        patterns: ["*"]
+        patterns: ['*']
