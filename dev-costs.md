@@ -14,4 +14,4 @@ vCPU-minute on Linux x64 (runner minute × vCPUs).
 Newest first. The weekly dev-cost review adds rows and measures their effect; a PR adds none.
 
 | Date | Change | Effect |
-|---|---|---|
+| ---- | ------ | ------ |
